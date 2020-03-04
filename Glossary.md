@@ -1,9 +1,9 @@
 |  Word | Description  |
 |---|---|
 |Knowledge Graph| A interactive knowledge diagram, which every node in diagram can popup the detail information about the knowledge |
-|Node| A button in Knowledge Graph, when click it, there is a popup dialog to show the detail information about the knowledge |
-|Circle Node| A circle node represent one class of knowledge that you might need to learn |
-|Rectangle Node| A rect node represent one topic of the linked circle node knowledge |
+|Knowledge Node| A button in Knowledge Graph, when click it, there is a popup dialog to show the detail information about the knowledge |
+|Circle Node| One type of knowledge node, represents one class of knowledge that you might need to learn |
+|Rectangle Node| One type of knowledge node, represents one topic of the linked circle node knowledge |
 |Solid Link| The line between circle nodes |
 |Dotted Link| The line between circle nodes and rect nodes |
 |Role| Role refer to the career direction of engineer, such as, front-end developer, back-end developer|
