@@ -1,4 +1,4 @@
-**1. knowledge_node: basic info about knowledge nodes in recipe**
+**1. knowledge_node: basic info about knowledge nodes in knowledge map**
 
 | data     | type | size      | desc                            |
 | -------- | ---------- | --------- | ------------------------------- |
@@ -16,7 +16,7 @@
 | itemId | number     |      | the id in items                   |
 | parent | number     |      | the parent node of knowledge node |
 
-**3. knowledge_Introduction: the details info of knowledge nodes**
+**3. knowledge_introduction: the details info of knowledge nodes**
 
 | data       | type | size       | desc                                                   |
 | ---------- | ---------- | ---------- | ------------------------------------------------------ |
